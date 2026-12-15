@@ -75,3 +75,4 @@ No. Starting with 2026.1, the installer requires Windows 10 version 1909 or late
 Loom is a trademark of Loom, Inc. Loom Enterprise is an independent Windows client and is not affiliated with or endorsed by Loom, Inc. Version numbers, dates, and feature listings reflect this client's own release history.
 
 <!-- m:ffd333b278 -->
+
